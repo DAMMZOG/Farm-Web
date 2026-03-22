@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington Farm</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Header -->
+    <header>
+        <h1>Abbington Farm</h1>
+        <p>Fresh produce, friendly animals and fun for all the family!</p>
+    </header>
+<!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop &amp; Café</a>
+        <a href="activities.html">Activities</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+<!-- Hero Image -->  
+    <img src="images/people.jpg" alt="People at the farm" class="hero">
+
+    <main>
+<!-- Contact Form -->
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you. Whether you have a question about our products, want to know more about our activities or just need directions, feel free to get in touch.</p>
+
+        <form action="/submit" method="post" class="form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="button" class="button" onclick="showMessage()">
+                Send Message
+            </button>
+            <p id="thankyou-message"  style="display: none; color: #4a7c3f; font-size: 24px; margin-top: 20px;">
+                Thank you for your Request!
+            </p>
+        </form>
+
+        <hr class="bottom-line line">
+<!-- Contact Information -->
+        <section class="two-column">
+
+            <div class="column">
+                <div class="info-box">
+                    <h3>Address &amp; Phone</h3>
+                    <p>Abbington Farm<br>
+                    Abington<br>
+                    Biggar<br>
+                    ML12 6RH</p>
+                    <p><strong>Tel:</strong> 01864 502501</p>
+                </div>
+            </div>
+            <!-- Opening Times -->
+            <div class="column">
+                <div class="info-box">
+                    <h3>Opening Times</h3>
+                    <p><strong>Monday to Saturday</strong><br>
+                    8:00am to 5:00pm</p>
+                    <p><strong>Sunday</strong><br>
+                    9:00am to 4:30pm</p>
+                </div>
+            </div>
+        </section>
+        <!-- Map -->
+        <hr class="bottom-line line">
+        <h3>Find Us</h3>
+        <iframe class="content-image" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2247.6899522053614!2d-3.4450868999999997!3d55.711760899999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4888017d5e4d7631%3A0xeae25200c5209560!2sOver%20Abington%20Farm!5e0!3m2!1sen!2suk!4v1774188249021!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </main>
+<!-- Footer -->
+    <footer>
+        <p>Abbington Farm, Abington, Biggar, ML12 6RH</p>
+        <p>Tel: 01864 502501</p>
+        <p>Mon - Sat: 8:00am to 5:00pm &nbsp;|&nbsp; Sunday: 9:00am to 4:30pm</p>
+        <p>&copy; 2025 Abbington Farm</p>
+    </footer>
+<!-- JavaScript for form submission -->
+    <script>
+        function showMessage(){
+            document.getElementById("thankyou-message").style.display = "block";
+        }
+    </script>
+</body>
+</html>
